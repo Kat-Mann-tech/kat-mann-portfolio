@@ -1,0 +1,171 @@
+/* TESTING & ITERATION */
+
+.ec-feedback {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+}
+
+.ec-feedback-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-feedback-header {
+  margin-bottom: 3rem;
+}
+
+.ec-feedback-label {
+  font-family: var(--font-code);
+  color: var(--fuchsia);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-feedback-header h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-feedback-header h2 span {
+  color: var(--fuchsia);
+}
+
+.ec-feedback-header > p:not(.ec-feedback-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 850px;
+}
+
+/* FEEDBACK CARDS */
+
+.ec-feedback-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-feedback-card {
+  padding: 2.5rem;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ec-feedback-date {
+  background-color: var(--lavender);
+}
+
+.ec-feedback-event {
+  background-color: var(--pastel-pink);
+}
+
+.ec-feedback-icon {
+  color: var(--blueberry);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-feedback-card h3 {
+  color: var(--blueberry);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.ec-feedback-card p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.ec-feedback-response {
+  border-top: 1px solid rgba(48, 37, 188, 0.2);
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.ec-feedback-response h4 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
+/* DATA PROTECTION CARD */
+
+.ec-feedback-privacy {
+  background-color: var(--code-background);
+  color: var(--white);
+  padding: 2.5rem;
+  border-radius: 16px;
+}
+
+.ec-feedback-privacy .ec-feedback-icon {
+  color: var(--highlight-pink);
+}
+
+.ec-feedback-privacy h3 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.ec-feedback-privacy p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 950px;
+  margin-bottom: 1rem;
+}
+
+.ec-feedback-exploring {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.ec-feedback-exploring h4 {
+  color: var(--highlight-pink);
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.ec-feedback-exploring p {
+  margin-bottom: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .ec-feedback {
+    padding: 3rem 0;
+  }
+
+  .ec-feedback-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-feedback-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ec-feedback-card,
+  .ec-feedback-privacy {
+    padding: 1.5rem;
+  }
+
+  .ec-feedback-card h3 {
+    font-size: 1.4rem;
+  }
+
+  .ec-feedback-card p,
+  .ec-feedback-privacy p {
+    font-size: 1rem;
+  }
+}

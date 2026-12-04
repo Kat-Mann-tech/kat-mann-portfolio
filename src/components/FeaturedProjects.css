@@ -1,0 +1,243 @@
+/* FEATURED PROJECTS SECTION */
+
+.featured-projects {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+}
+
+.featured-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+/* SECTION HEADER */
+
+.featured-header {
+  margin-bottom: 2.5rem;
+}
+
+.featured-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.featured-header h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1rem;
+}
+
+.featured-header h2 span {
+  color: var(--fuchsia);
+}
+
+.featured-intro {
+  color: var(--text-dark);
+  font-size: 1.1rem;
+  max-width: 650px;
+}
+
+/* PROJECT CARD */
+
+.featured-card {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  background-color: var(--white);
+  border-radius: 24px;
+  padding: 1.5rem;
+  gap: 3rem;
+  align-items: center;
+  box-shadow: 0 8px 30px rgba(48, 37, 188, 0.08);
+}
+
+/* PROJECT IMAGE */
+
+.featured-image {
+  background-color: var(--lavender);
+  border-radius: 16px;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  min-height: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+
+  color: var(--blueberry);
+  overflow: hidden;
+}
+
+.featured-image svg {
+  font-size: 4rem;
+}
+
+.featured-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* PROJECT CONTENT */
+
+.featured-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1rem 1rem 1rem 0;
+}
+
+.featured-category {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  color: var(--blueberry);
+  text-transform: uppercase;
+}
+
+.featured-content h3 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  color: var(--blueberry);
+  font-weight: 800;
+}
+
+.featured-description {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* TECHNOLOGY TAGS */
+
+.featured-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.featured-technologies span {
+  background-color: var(--lavender);
+  color: var(--blueberry);
+  padding: 0.4rem 0.9rem;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* CASE STUDY LINK */
+
+.featured-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.featured-link:hover {
+  color: var(--fuchsia);
+}
+
+/* CAROUSEL CONTROLS */
+
+.featured-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.carousel-arrow {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--blueberry);
+  background: transparent;
+  color: var(--blueberry);
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.carousel-arrow:hover {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+.carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.carousel-dot {
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--blueberry);
+  border-radius: 50%;
+  background-color: var(--lavender);
+}
+
+.carousel-dot.active {
+  background-color: var(--fuchsia);
+}
+
+/* VIEW ALL PROJECTS */
+
+.featured-view-all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: fit-content;
+  margin: 2rem auto 0;
+  color: var(--blueberry);
+  font-weight: 600;
+}
+
+.featured-view-all:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .featured-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .featured-content {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-projects {
+    padding: 3rem 0;
+  }
+
+  .featured-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .featured-card {
+    padding: 1rem;
+  }
+
+  .featured-content {
+    padding: 0.5rem;
+  }
+}

@@ -1,0 +1,245 @@
+/* ABOUT HERO */
+
+.about-hero {
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 5rem 0 4rem;
+  overflow: hidden;
+}
+
+.about-hero-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.about-hero-content {
+  min-width: 0;
+}
+
+.about-hero-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.about-hero-content h1 {
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.about-hero-content h1 span {
+  color: var(--highlight-pink);
+}
+
+.about-hero-description {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  max-width: 620px;
+}
+
+/* SECTION NAVIGATION */
+
+.about-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.about-hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--white);
+  border-radius: 30px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.about-hero-links a:hover {
+  background-color: var(--white);
+  color: var(--blueberry);
+}
+
+/* POLAROID PHOTO */
+
+.about-hero-photo {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  margin: 0 auto;
+}
+
+.about-hero-photo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--highlight-pink);
+  border-radius: 4px;
+  transform: rotate(-7deg);
+}
+
+.about-polaroid {
+  position: relative;
+  background-color: var(--white);
+  padding: 12px 12px 8px;
+  transform: rotate(4deg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-polaroid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+.about-polaroid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.8rem;
+  color: var(--blueberry);
+  text-align: center;
+  padding: 0.6rem 0;
+}
+
+.about-photo-tape {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  width: 110px;
+  height: 32px;
+  background-color: var(--pastel-pink);
+  opacity: 0.85;
+  transform: translateX(-50%) rotate(-6deg);
+  z-index: 2;
+}
+
+.about-sparkle {
+  position: absolute;
+  color: var(--highlight-pink);
+  line-height: 1;
+}
+
+.sparkle-one {
+  top: 0;
+  right: -35px;
+  font-size: 3rem;
+}
+
+.sparkle-two {
+  bottom: 10px;
+  left: -40px;
+  font-size: 2.5rem;
+}
+
+/* STATISTICS BANNER */
+
+.about-stats {
+  background-color: var(--fuchsia);
+  color: var(--white);
+  padding: 2rem 0;
+}
+
+.about-stats-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.about-stat {
+  text-align: center;
+  padding: 0.5rem 1rem;
+}
+
+.about-stat:not(:last-child) {
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.about-stat strong {
+  display: block;
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.about-stat p {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+}
+
+@media (min-width: 901px) {
+  .about-hero-content {
+    transform: translateY(10px);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .about-hero-content h1 {
+    font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  }
+}
+
+@media (max-width: 900px) {
+  .about-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-hero-content h1 {
+    letter-spacing: -1px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 3rem 0;
+  }
+
+  .about-hero-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .about-hero-description {
+    font-size: 1rem;
+  }
+
+  .about-hero-photo {
+    max-width: 280px;
+    margin-bottom: 1rem;
+  }
+
+  .about-stats-inner {
+    width: calc(100% - 2rem);
+  }
+
+  .about-stat {
+    padding: 0.5rem;
+  }
+
+  .about-stat strong {
+    font-size: 2.25rem;
+  }
+
+  .about-stat p {
+    font-size: 0.8rem;
+  }
+}

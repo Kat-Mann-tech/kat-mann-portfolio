@@ -1,0 +1,255 @@
+/* TECHNICAL IMPLEMENTATION */
+
+.ec-technical {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+}
+
+.ec-technical-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-technical-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-technical-header h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-technical-header h2 span {
+  color: var(--fuchsia);
+}
+
+.ec-technical-intro {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+/* TECHNICAL FEATURE CARDS */
+
+.ec-technical-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ec-technical-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.ec-technical-card:nth-child(2),
+.ec-technical-card:nth-child(6) {
+  background-color: var(--pastel-pink);
+}
+
+.ec-technical-card:nth-child(3) {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+.ec-technical-icon {
+  color: var(--blueberry);
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.ec-technical-card h3 {
+  color: var(--blueberry);
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.ec-technical-card p {
+  line-height: 1.8;
+}
+
+.ec-technical-card:nth-child(3) h3 {
+  color: var(--white);
+}
+
+.ec-technical-card:nth-child(3) .ec-technical-icon {
+  color: var(--highlight-pink);
+}
+
+/* APPLICATION ARCHITECTURE */
+
+.ec-architecture-card {
+  background-color: var(--code-background);
+  color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-top: 2rem;
+}
+
+.ec-architecture-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.ec-architecture-card h3 {
+  color: var(--white);
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 2rem;
+}
+
+.ec-architecture-diagram {
+  display: grid;
+  grid-template-columns: 1fr 50px 1fr 50px 1fr;
+  align-items: center;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+.ec-architecture-box {
+  background-color: var(--blueberry);
+  border: 1.5px solid var(--lavender);
+  border-radius: 16px;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.ec-architecture-box h4 {
+  color: var(--white);
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.ec-architecture-box p {
+  color: var(--white);
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.ec-architecture-box span {
+  color: var(--lavender);
+  font-size: 0.85rem;
+}
+
+.ec-architecture-arrow {
+  color: var(--highlight-pink);
+  font-size: 2.5rem;
+  text-align: center;
+  line-height: 1;
+}
+
+.ec-architecture-return {
+  max-width: 950px;
+  margin: 0.5rem auto 0;
+  text-align: center;
+}
+
+.ec-architecture-return svg {
+  display: block;
+  width: 100%;
+  height: 65px;
+  color: var(--highlight-pink);
+}
+
+.ec-architecture-return p {
+  color: var(--lavender);
+  font-size: 1rem;
+}
+
+.ec-architecture-caption {
+  color: var(--lavender);
+  text-align: center;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .ec-architecture-card {
+    padding: 1.5rem;
+  }
+
+  .ec-architecture-diagram {
+    grid-template-columns: 1fr;
+    max-width: 350px;
+    gap: 0.5rem;
+  }
+
+  .ec-architecture-arrow {
+    transform: rotate(90deg);
+  }
+
+  .ec-architecture-box {
+    padding: 1.5rem 1rem;
+  }
+
+  .ec-architecture-return svg {
+    display: none;
+  }
+
+  .ec-architecture-return {
+    margin-top: 1.5rem;
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .ec-technical-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ec-architecture {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .ec-architecture-diagram {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .ec-technical {
+    padding: 3rem 0;
+  }
+
+  .ec-technical-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-technical-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .ec-technical-card {
+    padding: 1.5rem;
+  }
+
+  .ec-architecture {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .ec-architecture-services {
+    grid-template-columns: 1fr;
+  }
+}

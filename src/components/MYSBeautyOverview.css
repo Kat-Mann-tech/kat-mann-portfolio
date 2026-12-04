@@ -1,0 +1,167 @@
+.mys-overview {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.mys-overview-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.mys-overview-label {
+  font-family: var(--font-code);
+  color: var(--fuchsia);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.mys-overview-inner > h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 2.5rem;
+}
+
+.mys-overview-inner > h2 span {
+  color: var(--fuchsia);
+}
+
+/* OVERVIEW GRID */
+
+.mys-overview-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: stretch;
+}
+
+.mys-overview-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.mys-overview-content > p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* RESEARCH CARD */
+
+.mys-research-card {
+  background-color: var(--blueberry);
+  color: var(--white);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-top: 0.5rem;
+}
+
+.mys-research-card > svg {
+  font-size: 2rem;
+  color: var(--highlight-pink);
+  margin-bottom: 1rem;
+}
+
+.mys-research-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.mys-research-card p {
+  line-height: 1.7;
+  color: var(--lavender);
+}
+
+/* OBJECTIVES CARD */
+
+.mys-objectives-card {
+  background-color: var(--lavender);
+  border-radius: 16px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.mys-objectives-card h3 {
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.mys-objectives-card h3 span {
+  color: var(--fuchsia);
+}
+
+.mys-objectives-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.mys-objectives-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.mys-objectives-card li svg {
+  color: var(--blueberry);
+  font-size: 1.4rem;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.mys-objectives-note {
+  border-top: 1px solid rgba(48, 37, 188, 0.2);
+  padding-top: 1.25rem;
+  margin-top: auto;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #70677d;
+  line-height: 1.6;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .mys-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .mys-overview {
+    padding: 3rem 0;
+  }
+
+  .mys-overview-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .mys-overview-inner > h2 {
+    margin-bottom: 2rem;
+  }
+
+  .mys-research-card,
+  .mys-objectives-card {
+    padding: 1.5rem;
+  }
+
+  .mys-overview-content > p,
+  .mys-objectives-card li {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,134 @@
+/* POLAROID WRAPPER */
+
+.polaroid-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  margin: 1.5rem auto;
+  isolation: isolate;
+}
+
+/* PINK BACKING LAYER */
+
+.polaroid-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--fuchsia);
+  transform: rotate(7deg) translate(8px, 8px);
+  z-index: -1;
+}
+
+/* WHITE FRAME */
+
+.polaroid {
+  position: relative;
+  background-color: var(--white);
+  padding: 14px 14px 10px;
+  transform: rotate(-6deg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(-2deg) translateY(-5px);
+}
+
+/* PHOTOGRAPH */
+
+.polaroid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+/* HANDWRITTEN CAPTION */
+
+.polaroid-caption {
+  font-family: var(--font-handwritten);
+  color: var(--blueberry);
+  font-size: 2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0.6rem 0;
+}
+
+/* PINK TAPE */
+
+.polaroid-tape {
+  position: absolute;
+  top: -17px;
+  left: 50%;
+  width: 110px;
+  height: 35px;
+  background-color: var(--pastel-pink);
+  opacity: 0.95;
+  transform: translateX(-50%) rotate(8deg);
+  z-index: 2;
+
+  clip-path: polygon(
+    2% 0, 98% 0,
+    96% 20%, 100% 40%,
+    97% 60%, 100% 80%,
+    98% 100%, 0 100%,
+    3% 80%, 0 60%,
+    3% 40%, 0 20%
+  );
+}
+
+/* DECORATIVE SPARKLES */
+
+.polaroid-star {
+  position: absolute;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.star-one {
+  top: -15px;
+  right: -35px;
+  font-size: 3rem;
+  color: var(--white);
+}
+
+.star-two {
+  bottom: 25px;
+  left: -35px;
+  font-size: 2.8rem;
+  color: var(--highlight-pink);
+}
+
+.star-three {
+  bottom: 60px;
+  right: -40px;
+  font-size: 2rem;
+  color: var(--pastel-pink);
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .polaroid-wrapper {
+    max-width: 240px;
+    width: calc(100% - 64px);
+  }
+
+  .polaroid-caption {
+    font-size: 1.7rem;
+  }
+
+  .star-one,
+  .star-two,
+  .star-three {
+    font-size: 1.8rem;
+  }
+
+  .star-one,
+  .star-three {
+    right: -25px;
+  }
+
+  .star-two {
+    left: -25px;
+  }
+}

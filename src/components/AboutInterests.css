@@ -1,0 +1,586 @@
+/* LIFE OUTSIDE TECH */
+
+.about-interests-section {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+  scroll-margin-top: 90px;
+}
+
+.about-interests-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.interests-heading {
+  margin-bottom: 3rem;
+}
+
+.interests-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.interests-heading h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--blueberry);
+  margin-bottom: 1.25rem;
+}
+
+.interests-heading h2 span {
+  color: var(--fuchsia);
+}
+
+.interests-intro {
+  max-width: 850px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* BENTO GRID */
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.interest-card {
+  min-width: 0;
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  background-color: var(--white);
+}
+
+.interest-card h3 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.75px;
+  color: var(--blueberry);
+  margin-bottom: 1.25rem;
+}
+
+.interest-card p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.interest-card p:last-child {
+  margin-bottom: 0;
+}
+
+.interest-icon {
+  font-size: 2.5rem;
+  color: var(--fuchsia);
+  margin-bottom: 1.25rem;
+}
+
+.interest-card .interest-handwritten {
+  font-family: var(--font-handwritten);
+  color: var(--blueberry);
+  font-size: 1.9rem;
+  line-height: 1.3;
+}
+
+/* RUNNING CARD */
+
+.interest-running {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+.interest-running h3 {
+  color: var(--white);
+}
+
+.interest-running .interest-icon {
+  color: var(--highlight-pink);
+}
+
+.running-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.running-stats strong {
+  display: block;
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.running-stats div:last-child strong {
+  color: var(--highlight-pink);
+}
+
+.running-stats span {
+  display: block;
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+/* SIX STAR POLAROID */
+
+.running-polaroid {
+  background-color: var(--white);
+  padding: 10px 10px 5px;
+  max-width: 360px;
+  margin: 0 auto 2rem;
+  transform: rotate(-3deg);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.running-polaroid img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+    object-position: center 65%;
+}
+
+.running-polaroid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.7rem;
+  color: var(--blueberry);
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+/* SMALL MARATHON PHOTOS */
+
+.running-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.running-photo-grid figure {
+  background-color: var(--white);
+  padding: 8px 8px 4px;
+}
+
+.running-photo-grid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 10%;
+}
+
+.running-photo-grid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.5rem;
+  text-align: center;
+  color: var(--blueberry);
+}
+
+.running-photo-grid figure:first-child img {
+  object-position: center 100%;
+}
+
+/* TRAVEL CARD */
+
+.interest-travel {
+  background-color: var(--white);
+}
+
+.travel-main-photo {
+  margin: 1.5rem 0;
+}
+
+.travel-main-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.travel-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.travel-photo-grid img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.travel-main-photo figcaption,
+.travel-photo-grid figcaption {
+  font-family: var(--font-handwritten);
+  color: var(--blueberry);
+  font-size: 1.4rem;
+  text-align: center;
+  padding: 0.5rem 0;
+  line-height: 1.3;
+}
+
+.interest-travel .interest-handwritten {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+
+/* R2-D2 FEATURE */
+
+.interest-r2d2 {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  background-color: var(--pastel-pink);
+}
+
+.interest-r2d2 .interest-icon {
+  color: var(--blueberry);
+}
+
+.r2d2-video-wrapper {
+  min-width: 0;
+}
+
+.r2d2-video {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  background-color: var(--code-background);
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.interest-card .r2d2-sound-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+/* CAKE GALLERY */
+
+.interest-baking {
+  grid-column: 1 / -1;
+}
+
+.interest-baking > p {
+  max-width: 800px;
+}
+
+.cake-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.cake-photo-button {
+  display: block;
+  position: relative;
+  width: 100%;
+  border: none;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: var(--lavender);
+}
+
+.cake-photo-button img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.cake-photo-button:hover img {
+  transform: scale(1.04);
+}
+
+.cake-expand-icon {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  font-size: 1.1rem;
+}
+
+.cake-photo-grid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.7rem;
+  color: var(--blueberry);
+  text-align: center;
+  padding-top: 0.75rem;
+}
+
+/* CAKE INSTAGRAM LINK */
+
+.cake-instagram-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.cake-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.5rem;
+  border: 1.5px solid var(--blueberry);
+  border-radius: 50px;
+  color: var(--blueberry);
+  font-weight: 600;
+  text-align: center;
+  transition: background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.cake-instagram-link:hover {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+.cake-instagram-link svg {
+  flex-shrink: 0;
+}
+
+/* SPICE GIRLS */
+
+.interest-music {
+  background-color: var(--fuchsia);
+  color: var(--code-background);
+  padding: 2rem;
+}
+
+.interest-music h3,
+.interest-music .interest-icon {
+  color: var(--code-background);
+}
+
+/* WEDDING */
+
+.interest-wedding {
+  background-color: var(--white);
+  padding: 2rem;
+}
+
+.interest-music h3,
+.interest-wedding h3 {
+  font-size: 1.9rem;
+  margin-bottom: 0.75rem;
+}
+
+/* CAKE LIGHTBOX */
+
+.cake-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(20, 16, 45, 0.94);
+  padding: 3rem 1.5rem;
+}
+
+.cake-lightbox-content {
+  max-width: 90vw;
+  text-align: center;
+}
+
+.cake-lightbox-content img {
+  max-width: 100%;
+  max-height: 78vh;
+  object-fit: contain;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+.cake-lightbox-content figcaption {
+  font-family: var(--font-handwritten);
+  color: var(--white);
+  font-size: 2rem;
+  margin-top: 0.75rem;
+}
+
+.cake-lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  font-size: 1.5rem;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .interest-card {
+    padding: 1.75rem;
+  }
+
+  .interest-r2d2 {
+    gap: 2rem;
+  }
+
+  .running-stats strong {
+    font-size: 3rem;
+  }
+
+  .cake-photo-grid {
+    gap: 1rem;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .about-interests-section {
+    padding: 3rem 0;
+  }
+
+  .about-interests-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .interests-heading {
+    margin-bottom: 2rem;
+  }
+
+  .interests-intro {
+    font-size: 1rem;
+  }
+
+  .interests-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .interest-card {
+    padding: 1.5rem;
+  }
+
+  .interest-r2d2 {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .running-polaroid {
+    max-width: 280px;
+  }
+
+  .cake-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .cake-photo-grid figure {
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .cake-photo-button img {
+    aspect-ratio: 4 / 5;
+  }
+
+  .cake-photo-grid figcaption {
+    font-size: 1.5rem;
+  }
+
+  .travel-photo-grid figcaption {
+    font-size: 1.25rem;
+  }
+
+  .cake-lightbox-content figcaption {
+    font-size: 1.6rem;
+  }
+}
+
+/* LIGHTBOX NAVIGATION ARROWS */
+
+.cake-lightbox-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.2s ease;
+}
+
+.cake-lightbox-prev {
+  left: 2rem;
+}
+
+.cake-lightbox-next {
+  right: 2rem;
+}
+
+.cake-lightbox-arrow:hover {
+  background-color: var(--pastel-pink);
+}
+
+@media (max-width: 768px) {
+  .cake-lightbox-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.4rem;
+  }
+
+  .cake-lightbox-prev {
+    left: 0.75rem;
+  }
+
+  .cake-lightbox-next {
+    right: 0.75rem;
+  }
+}
+
+/* INDIVIDUAL CAKE PHOTO POSITIONING */
+
+.cake-photo-grid figure:nth-child(1) img {
+  object-position: 35% center;
+}
+
+.cake-photo-grid figure:nth-child(3) img {
+  object-position: 0% center;
+}

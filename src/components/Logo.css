@@ -1,0 +1,21 @@
+/* BRAND LOGO */
+
+.brand-logo {
+  display: inline-block;
+  font-family: var(--font-code);
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -2px;
+  line-height: 1.2;
+  color: var(--white);
+}
+
+.brand-logo span {
+  color: var(--highlight-pink);
+}
+
+@media (max-width: 768px) {
+  .brand-logo {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,250 @@
+/* DESIGN & DEVELOPMENT */
+
+.kc-design {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+}
+
+.kc-design-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.kc-design h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.kc-design h2 span {
+  color: var(--fuchsia);
+}
+
+.kc-design-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+/* FEATURE CARDS */
+
+.kc-design-card {
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.kc-discover-card,
+.kc-connect-card {
+  background-color: var(--white);
+}
+
+.kc-explore-card {
+  background-color: var(--lavender);
+}
+
+.kc-design-label {
+  font-family: var(--font-code);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: var(--fuchsia);
+  margin-bottom: 1rem;
+}
+
+.kc-design-card h3 {
+  color: var(--blueberry);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 1.25rem;
+}
+
+.kc-design-card p:not(.kc-design-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+  max-width: 900px;
+}
+
+/* DISCOVER */
+
+.kc-discover-card {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+/* SCREENSHOTS */
+
+.kc-design-image {
+  min-width: 0;
+  margin: 0;
+  background-color: var(--lavender);
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.kc-design-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.kc-design-image figcaption {
+  font-size: 0.85rem;
+  color: var(--blueberry);
+  text-align: center;
+  margin-top: 0.85rem;
+}
+
+.kc-screenshot-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background-color: transparent;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.kc-contact-image .kc-screenshot-button {
+  max-width: 240px;
+  margin: 0 auto;
+  border-radius: 24px;
+}
+
+/* EXPLORE */
+
+.kc-gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  align-items: start;
+}
+
+.kc-gallery-grid .kc-design-image {
+  background-color: var(--white);
+}
+
+/* CONNECT */
+
+.kc-connect-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.kc-contact-image img {
+  max-width: 240px;
+  margin: 0 auto;
+  border: 8px solid var(--code-background);
+  border-radius: 24px;
+}
+
+/* TECHNICAL FEATURES */
+
+.kc-technical-card {
+  background-color: var(--code-background);
+  color: var(--white);
+  padding: 2.5rem;
+  border-radius: 16px;
+  margin-top: 3rem;
+}
+
+.kc-technical-card .kc-section-label {
+  color: var(--highlight-pink);
+  margin-bottom: 1rem;
+}
+
+.kc-technical-card h3 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 2rem;
+}
+
+.kc-technical-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.kc-technical-item {
+  background-color: var(--blueberry);
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.kc-technical-item svg {
+  color: var(--highlight-pink);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.kc-technical-item h4 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.kc-technical-item p {
+  font-size: 0.9rem;
+  color: var(--lavender);
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .kc-technical-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .kc-design {
+    padding: 3rem 0;
+  }
+
+  .kc-design-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .kc-design-intro {
+    font-size: 1rem;
+  }
+
+  .kc-discover-card,
+  .kc-gallery-grid,
+  .kc-connect-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .kc-design-card,
+  .kc-technical-card {
+    padding: 1.5rem;
+  }
+
+  .kc-design-card p:not(.kc-design-label) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .kc-technical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kc-design-image {
+    padding: 0.75rem;
+  }
+}

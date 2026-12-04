@@ -1,0 +1,567 @@
+/* CV CONTENT SECTION */
+
+.cv-content-section {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+}
+
+.cv-content-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+/* STICKY SIDEBAR */
+
+.cv-sidebar {
+  position: sticky;
+  top: 2rem;
+}
+
+.cv-contents {
+  background-color: var(--lavender);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+}
+
+.cv-contents-label {
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--blueberry);
+  margin-bottom: 1.5rem;
+}
+
+.cv-contents-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.cv-contents-links a {
+  display: block;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  color: var(--blueberry);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.cv-contents-links a:hover {
+  background-color: var(--white);
+}
+
+.cv-contents-links a.active {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+/* BACK TO TOP */
+
+.cv-back-to-top {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: none;
+  border: none;
+  border-top: 1px solid rgba(48, 37, 188, 0.15);
+  color: var(--blueberry);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-align: left;
+  padding: 1.25rem 1rem 0.25rem;
+  margin-top: 1rem;
+}
+
+.cv-back-to-top:hover {
+  color: var(--fuchsia);
+}
+
+/* MOBILE CONTENTS BUTTON */
+
+.cv-mobile-toggle {
+  display: none;
+}
+
+/* MAIN CV CONTENT */
+
+.cv-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.cv-section-card {
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  padding: 2.5rem;
+  scroll-margin-top: 2rem;
+}
+
+.cv-section-label {
+  font-family: var(--font-code);
+  color: var(--fuchsia);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.cv-section-card h2 {
+  color: var(--blueberry);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  margin-bottom: 1.5rem;
+}
+
+.cv-section-card h2 span {
+  color: var(--fuchsia);
+}
+
+.cv-section-card p:not(.cv-section-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE — TABLET */
+
+@media (max-width: 1000px) {
+  .cv-content-inner {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  .cv-contents {
+    padding: 1.25rem;
+  }
+
+  .cv-section-card {
+    padding: 2rem;
+  }
+}
+
+/* RESPONSIVE — MOBILE */
+
+@media (max-width: 768px) {
+  .cv-content-section {
+    padding: 3rem 0;
+  }
+
+  .cv-content-inner {
+    width: calc(100% - 2.5rem);
+    grid-template-columns: 1fr;
+  }
+
+  .cv-sidebar {
+    position: static;
+  }
+
+  .cv-contents-label {
+    display: none;
+  }
+
+  .cv-mobile-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--blueberry);
+    font-weight: 600;
+  }
+
+  .cv-contents-links {
+    display: none;
+  }
+
+  .cv-contents-links.is-open {
+    display: flex;
+    margin-top: 1rem;
+  }
+
+  .cv-section-card {
+    padding: 1.5rem;
+  }
+
+  .cv-section-card p:not(.cv-section-label) {
+    font-size: 1rem;
+  }
+}
+
+/* PROFESSIONAL PROFILE */
+
+#professional-profile p + p {
+  margin-top: 1rem;
+}
+
+/* EDUCATION & CERTIFICATIONS */
+
+.cv-education-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cv-education-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--lavender);
+}
+
+.cv-education-item:first-child {
+  padding-top: 0.5rem;
+}
+
+.cv-education-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* QUALIFICATION TITLE */
+
+.cv-education-item h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--blueberry);
+  line-height: 1.4;
+  margin-bottom: 0.35rem;
+}
+
+/* INSTITUTION AND DATE */
+
+.cv-section-card .cv-education-item .cv-education-institution {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+/* COURSE DESCRIPTION */
+
+.cv-section-card .cv-education-item .cv-education-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+.cv-section-card .cv-education-item p:last-child {
+  margin-bottom: 0;
+}
+
+.cv-section-card .cv-education-achievement {
+  color: var(--text-dark);
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+/* EDUCATION — MOBILE */
+
+@media (max-width: 768px) {
+  .cv-education-item {
+    padding: 1.25rem 0;
+  }
+
+  .cv-education-item h3 {
+    font-size: 1.1rem;
+  }
+}
+
+/* PROFESSIONAL EXPERIENCE */
+
+.cv-experience-item {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--lavender);
+}
+
+.cv-experience-item:first-child {
+  padding-top: 0.5rem;
+}
+
+.cv-experience-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* EMPLOYER AND DATES */
+
+.cv-experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.cv-experience-header h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--blueberry);
+  line-height: 1.4;
+}
+
+.cv-experience-date {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  white-space: nowrap;
+}
+
+/* JOB TITLE */
+
+.cv-section-card .cv-experience-item .cv-job-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+/* RESPONSIBILITIES */
+
+.cv-responsibilities {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  margin: 0;
+}
+
+.cv-responsibilities li {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+  padding-left: 0.25rem;
+  margin-bottom: 0.65rem;
+}
+
+.cv-responsibilities li:last-child {
+  margin-bottom: 0;
+}
+
+/* EXPERIENCE — MOBILE */
+
+@media (max-width: 768px) {
+  .cv-experience-item {
+    padding: 1.25rem 0;
+  }
+
+  .cv-experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .cv-experience-header h3 {
+    font-size: 1.1rem;
+  }
+
+  .cv-experience-date {
+    font-size: 0.9rem;
+  }
+
+  .cv-responsibilities li {
+    font-size: 0.95rem;
+  }
+}
+
+/* SELECTED PROJECTS */
+
+.cv-section-card .cv-project-technologies {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
+.cv-project-list .cv-experience-item > p {
+  margin-bottom: 0.75rem;
+}
+
+/* PROJECT LINKS */
+
+.cv-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.25rem;
+}
+
+.cv-project-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.cv-project-links a:hover {
+  text-decoration: underline;
+}
+
+.cv-project-coming-soon {
+  color: var(--text-dark);
+  font-size: 0.9rem;
+  font-style: italic;
+  opacity: 0.8;
+}
+
+/* PROJECT STATUS */
+
+.cv-section-card .cv-project-status {
+  color: var(--blueberry);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+/* EXPLORE ALL PROJECTS BUTTON */
+
+.cv-projects-footer {
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid var(--lavender);
+  margin-top: 1.5rem;
+  padding-top: 2rem;
+}
+
+.cv-all-projects {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 1.5px solid var(--blueberry);
+  border-radius: 50px;
+  padding: 0.85rem 1.5rem;
+  color: var(--blueberry);
+  font-weight: 600;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.cv-all-projects:hover {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+/* TECHNICAL CAPABILITIES */
+
+.cv-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 2rem;
+}
+
+/* SKILL CATEGORIES */
+
+.cv-skill-category {
+  padding: 0 0 1.5rem;
+  border-bottom: 1px solid var(--lavender);
+}
+
+.cv-skill-category h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--blueberry);
+  line-height: 1.4;
+  margin-bottom: 0.75rem;
+}
+
+.cv-section-card .cv-skill-category p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+/* WEBSITE MANAGEMENT & OPTIMISATION */
+
+.cv-skill-category:nth-last-child(-n + 2) {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* TECHNICAL CAPABILITIES — MOBILE */
+
+@media (max-width: 768px) {
+  .cv-skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .cv-skill-category h3 {
+    font-size: 1.1rem;
+  }
+
+  .cv-section-card .cv-skill-category p {
+    font-size: 0.95rem;
+  }
+
+  .cv-skill-category:nth-last-child(2) {
+  border-bottom: 1px solid var(--lavender);
+  padding-bottom: 1.5rem;
+}
+}
+
+/* ADDITIONAL INTERESTS */
+
+.cv-interest-link {
+  color: var(--blueberry);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cv-interest-link:hover {
+  color: var(--fuchsia);
+}
+
+@media (max-width: 768px) {
+  .cv-back-to-top {
+    display: none;
+  }
+}
+
+/* MOBILE BACK TO CONTENTS */
+
+.cv-mobile-section-footer {
+  display: none;
+}
+
+#cv-contents {
+  scroll-margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .cv-mobile-section-footer {
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid var(--lavender);
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+  }
+
+  .cv-mobile-section-footer button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 600;
+  min-height: 44px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+  .cv-mobile-section-footer button:hover {
+  color: var(--fuchsia);
+}
+}

@@ -1,0 +1,373 @@
+/* ENERGY CHAMPIONS — THE SOLUTION */
+
+.ec-solution {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ec-solution-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-solution-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-solution-inner h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.ec-solution-inner h2 span {
+  color: var(--fuchsia);
+}
+
+.ec-solution-intro {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+/* SOLUTION CARDS */
+
+.ec-solution-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-solution-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 3rem;
+}
+
+/* FEATURE CONTENT */
+
+.ec-feature-label {
+  font-family: var(--font-code);
+  color: var(--fuchsia);
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.ec-solution-content h3 {
+  color: var(--blueberry);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.75px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-solution-content > p:not(.ec-feature-label) {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.ec-feature-list {
+  padding-left: 1.25rem;
+  margin-top: 1.5rem;
+  color: var(--text-dark);
+}
+
+.ec-feature-list li {
+  padding-left: 0.25rem;
+  margin-bottom: 0.6rem;
+  line-height: 1.7;
+}
+
+.ec-feature-list li::marker {
+  color: var(--fuchsia);
+}
+
+/* SCREENSHOTS */
+
+.ec-screenshot {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+}
+
+.ec-screenshot-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  border-radius: 10px;
+  background-color: transparent;
+  overflow: hidden;
+}
+
+.ec-screenshot-button img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ec-screenshot figcaption {
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 0.75rem;
+}
+
+.ec-expand-icon {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  transition: transform 0.2s ease;
+}
+
+.ec-screenshot-button:hover .ec-expand-icon {
+  transform: scale(1.1);
+}
+
+/* MOBILE FORM SCREENSHOTS */
+
+.ec-form-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1.25rem;
+  padding: 2rem;
+  background-color: var(--lavender);
+  border-radius: 16px;
+}
+
+.ec-mobile-screenshot {
+  max-width: 210px;
+  margin: 0 auto;
+}
+
+.ec-mobile-screenshot .ec-screenshot-button {
+  border: 6px solid var(--code-background);
+  border-radius: 20px;
+}
+
+.ec-mobile-screenshot img {
+  max-height: 480px;
+  object-fit: cover;
+  object-position: top;
+}
+
+/* HEAT PUMP CHAMPIONS */
+
+.ec-heat-pump-images {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--lavender);
+  padding: 1.5rem;
+  border-radius: 16px;
+}
+
+.ec-heat-pump-images .ec-mobile-screenshot {
+  max-width: 160px;
+}
+
+.ec-heat-pump-images .ec-mobile-screenshot img {
+  max-height: 350px;
+  object-fit: contain;
+}
+
+.ec-heat-pump-images figcaption {
+  font-size: 0.8rem;
+}
+
+/* VOLUNTEER SUPPORT */
+
+.ec-support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.ec-support-card {
+  background-color: var(--lavender);
+  padding: 1.5rem;
+  border-radius: 12px;
+}
+
+.ec-support-card .ec-screenshot-button {
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ec-support-card .ec-screenshot-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ec-support-card .ec-mobile-screenshot {
+  max-width: 150px;
+}
+
+.ec-support-card h4 {
+  color: var(--blueberry);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.ec-support-card > p {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+/* DESIGNING FOR ENGAGEMENT */
+
+.ec-engagement-card {
+  background-color: var(--blueberry);
+  color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.ec-engagement-card .ec-feature-label {
+  color: var(--highlight-pink);
+}
+
+.ec-engagement-card .ec-solution-content h3 {
+  color: var(--white);
+}
+
+.ec-engagement-card .ec-solution-content > p:not(.ec-feature-label) {
+  color: var(--white);
+  max-width: 900px;
+}
+
+.ec-engagement-image {
+  background-color: var(--code-background);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin: 2rem auto;
+  max-width: 650px;
+}
+
+.ec-engagement-image figcaption {
+  color: var(--white);
+}
+
+.ec-branding-note {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 1.5rem;
+}
+
+.ec-branding-note h4 {
+  color: var(--highlight-pink);
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.ec-branding-note p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 900px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .ec-solution-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .ec-support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ec-support-card .ec-screenshot {
+    max-width: 450px;
+    margin: 0 auto;
+  }
+
+  .ec-support-card .ec-mobile-screenshot {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ec-solution {
+    padding: 3rem 0;
+  }
+
+  .ec-solution-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-solution-inner h2 {
+    letter-spacing: -1px;
+  }
+
+  .ec-solution-card,
+  .ec-engagement-card {
+    padding: 1.5rem;
+  }
+
+  .ec-solution-intro,
+  .ec-solution-content > p:not(.ec-feature-label),
+  .ec-branding-note p {
+    font-size: 1rem;
+  }
+
+  .ec-form-images,
+  .ec-heat-pump-images {
+    padding: 1rem;
+    gap: 0.75rem;
+  }
+
+  .ec-engagement-image {
+    padding: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ec-form-images {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .ec-heat-pump-images {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

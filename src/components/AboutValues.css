@@ -1,0 +1,124 @@
+/* ABOUT VALUES SECTION */
+
+.about-values {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+  scroll-margin-top: 90px;
+}
+
+.about-values-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.about-values-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.about-values h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--blueberry);
+  margin-bottom: 1rem;
+}
+
+.about-values h2 span {
+  color: var(--fuchsia);
+}
+
+.about-values-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+}
+
+/* VALUES GRID */
+
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.about-value-card {
+  background-color: var(--white);
+  border: 1px solid var(--lavender);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.about-value-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(33, 29, 53, 0.08);
+}
+
+/* ICONS */
+
+.about-value-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  background-color: var(--lavender);
+  color: var(--blueberry);
+  border-radius: 12px;
+  font-size: 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+/* CARD CONTENT */
+
+.about-value-card h3 {
+  color: var(--blueberry);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.about-value-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-dark);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .about-values {
+    padding: 3rem 0;
+  }
+
+  .about-values-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .about-values-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .about-value-card {
+    padding: 1.5rem;
+  }
+
+  .about-values-intro {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .about-value-card h3 {
+    font-size: 1.4rem;
+  }
+}

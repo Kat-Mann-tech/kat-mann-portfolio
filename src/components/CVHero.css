@@ -1,0 +1,158 @@
+/* CV HERO */
+
+.cv-hero {
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 5.8rem 0 4rem;
+}
+
+.cv-hero-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+/* HERO TEXT */
+
+.cv-hero-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.cv-hero-heading {
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -2px;
+}
+
+.cv-hero-heading span {
+  color: var(--highlight-pink);
+}
+
+.cv-hero-role {
+  font-size: 1.3rem;
+  font-weight: 500;
+}
+
+.cv-hero-intro {
+  font-size: 1.15rem;
+  color: var(--lavender);
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+/* DOWNLOAD BUTTONS */
+
+.cv-hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.cv-btn-primary,
+.cv-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.cv-btn-primary {
+  background-color: var(--fuchsia);
+  color: var(--white);
+  border: 2px solid var(--fuchsia);
+}
+
+.cv-btn-secondary {
+  border: 2px solid var(--white);
+  color: var(--white);
+}
+
+.cv-btn-primary:hover,
+.cv-btn-secondary:hover {
+  background-color: var(--white);
+  border-color: var(--white);
+  color: var(--blueberry);
+  transform: translateY(-3px);
+}
+
+/* PROFESSIONAL LINKS */
+
+.cv-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.75rem;
+}
+
+.cv-hero-links a,
+.cv-hero-links > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.cv-hero-links svg {
+  color: var(--highlight-pink);
+  flex-shrink: 0;
+}
+
+.cv-hero-links a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .cv-hero-heading {
+    font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  }
+}
+
+@media (max-width: 900px) {
+  .cv-hero {
+    padding: 3rem 0;
+  }
+
+  .cv-hero-heading {
+    letter-spacing: -1px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cv-hero-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .cv-hero-role {
+    font-size: 1.1rem;
+  }
+
+  .cv-hero-intro {
+    font-size: 1rem;
+  }
+
+  .cv-hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cv-hero-links {
+    gap: 1rem 1.5rem;
+  }
+}

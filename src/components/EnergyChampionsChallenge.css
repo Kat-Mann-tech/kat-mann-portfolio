@@ -1,0 +1,178 @@
+/* ENERGY CHAMPIONS — THE CHALLENGE */
+
+.ec-challenge {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ec-challenge-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-challenge-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-challenge-inner h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
+
+.ec-challenge-inner h2 span {
+  color: var(--fuchsia);
+}
+
+/* TWO-COLUMN LAYOUT */
+
+.ec-challenge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+}
+
+/* PROJECT STORY */
+
+.ec-challenge-story {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.ec-challenge-story p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+/* KEY CHALLENGES CARD */
+
+.ec-challenges-card {
+  background-color: var(--lavender);
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.ec-challenges-card h3 {
+  color: var(--blueberry);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.ec-challenges-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.ec-challenge-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.ec-challenge-icon {
+  color: var(--blueberry);
+  font-size: 1.6rem;
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.ec-challenge-item h4 {
+  color: var(--blueberry);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.ec-challenge-item p {
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* THE OPPORTUNITY */
+
+.ec-opportunity {
+  background-color: var(--blueberry);
+  color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-top: 3rem;
+}
+
+.ec-opportunity-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.ec-opportunity h3 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.ec-opportunity > p:last-child {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  max-width: 850px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .ec-challenge-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .ec-challenge {
+    padding: 3rem 0;
+  }
+
+  .ec-challenge-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-challenge-inner h2 {
+    letter-spacing: -1px;
+  }
+
+  .ec-challenge-story p {
+    font-size: 1rem;
+  }
+
+  .ec-challenges-card {
+    padding: 1.5rem;
+  }
+
+  .ec-opportunity {
+    padding: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .ec-opportunity > p:last-child {
+    font-size: 1rem;
+  }
+}

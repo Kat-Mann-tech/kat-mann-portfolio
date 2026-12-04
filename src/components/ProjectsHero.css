@@ -1,0 +1,229 @@
+/* PROJECTS HERO */
+
+.projects-hero {
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 5rem 0 4rem;
+  overflow: hidden;
+}
+
+.projects-hero-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.projects-hero-content {
+  min-width: 0;
+}
+
+.projects-hero-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+}
+
+.projects-hero-content h1 {
+  font-size: clamp(2.5rem, 4.5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.projects-hero-content h1 span {
+  color: var(--highlight-pink);
+}
+
+.projects-hero-description {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+  max-width: 620px;
+}
+
+/* HERO NAVIGATION */
+
+.projects-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.projects-hero-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--white);
+  border-radius: 30px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.projects-hero-links a:hover {
+  background-color: var(--white);
+  color: var(--blueberry);
+}
+
+/* DESIGN & DEVELOPMENT PROCESS */
+
+.projects-process {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.process-card {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  border-radius: 16px;
+  min-height: 100px;
+}
+
+.process-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.process-content h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.process-content p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* DISCOVER */
+
+.process-discover {
+  background-color: var(--lavender);
+  color: var(--blueberry);
+}
+
+.process-discover p {
+  color: var(--text-dark);
+}
+
+/* DESIGN */
+
+.process-design {
+  background-color: var(--pastel-pink);
+  color: var(--blueberry);
+}
+
+.process-design p {
+  color: var(--text-dark);
+}
+
+/* DEVELOP */
+
+.process-develop {
+  background-color: var(--code-background);
+  color: var(--white);
+}
+
+.process-develop .process-icon {
+  color: var(--highlight-pink);
+}
+
+.process-develop p {
+  color: var(--lavender);
+}
+
+/* DELIVER */
+
+.process-deliver {
+  background-color: var(--white);
+  color: var(--blueberry);
+}
+
+.process-deliver p {
+  color: var(--text-dark);
+}
+
+/* DESKTOP ALIGNMENT */
+
+@media (min-width: 901px) {
+  .projects-hero-content {
+    align-self: start;
+    padding-top: 14px;
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+  .projects-hero-content h1 {
+    font-size: clamp(2.5rem, 4.5vw, 3.5rem);
+  }
+}
+
+@media (max-width: 900px) {
+  .projects-hero-inner {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .projects-hero-content h1 {
+    letter-spacing: -1px;
+  }
+
+  .projects-process {
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-hero {
+    padding: 3rem 0;
+  }
+
+  .projects-hero-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .projects-hero-description {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .projects-process {
+    grid-template-columns: 1fr;
+  }
+
+  .process-card {
+  padding: 1rem 1.25rem;
+  gap: 1rem;
+  min-height: 82px;
+}
+
+  .process-icon {
+    font-size: 1.75rem;
+  }
+
+  .process-content h2 {
+    font-size: 1.2rem;
+  }
+}

@@ -1,0 +1,211 @@
+/* ENERGY CHAMPIONS — DISCOVERY */
+
+.ec-discovery {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+  scroll-margin-top: 2rem;
+}
+
+.ec-discovery-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-discovery-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-discovery-inner h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  line-height: 1.1;
+  margin-bottom: 1.5rem;
+}
+
+.ec-discovery-inner h2 span {
+  color: var(--fuchsia);
+}
+
+/* INTRODUCTION */
+
+.ec-discovery-intro {
+  max-width: 900px;
+  margin-bottom: 2.5rem;
+}
+
+.ec-discovery-intro p {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.ec-discovery-intro p + p {
+  margin-top: 1rem;
+}
+
+/* USER NEEDS GRID */
+
+.ec-discovery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+/* USER CARDS */
+
+.ec-user-card {
+  padding: 2.5rem;
+  border-radius: 16px;
+}
+
+.ec-organisation {
+  background-color: var(--white);
+}
+
+.ec-volunteers {
+  background-color: var(--pastel-pink);
+}
+
+.ec-user-icon {
+  color: var(--blueberry);
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-user-card h3 {
+  color: var(--blueberry);
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 0.5rem;
+}
+
+.ec-user-subtitle {
+  color: var(--text-dark);
+  font-size: 1rem;
+  font-weight: 500;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(48, 37, 188, 0.15);
+}
+
+/* USER NEEDS LIST */
+
+.ec-user-needs {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.ec-user-needs li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  color: var(--text-dark);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.ec-user-needs svg {
+  color: var(--blueberry);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  margin-top: 0.25rem;
+}
+
+/* ONGOING FEEDBACK */
+
+.ec-discovery-feedback {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-top: 1.5rem;
+}
+
+.ec-feedback-heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.ec-feedback-heading svg {
+  color: var(--fuchsia);
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.ec-feedback-heading h3 {
+  color: var(--blueberry);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.ec-discovery-feedback p {
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 950px;
+}
+
+.ec-discovery-feedback p + p {
+  margin-top: 1rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .ec-discovery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .ec-discovery {
+    padding: 3rem 0;
+  }
+
+  .ec-discovery-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-discovery-inner h2 {
+    letter-spacing: -1px;
+  }
+
+  .ec-discovery-intro p {
+    font-size: 1rem;
+  }
+
+  .ec-user-card {
+    padding: 1.5rem;
+  }
+
+  .ec-user-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .ec-discovery-feedback {
+    padding: 1.5rem;
+  }
+
+  .ec-discovery-feedback p {
+    font-size: 1rem;
+  }
+
+  .ec-feedback-heading {
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+}

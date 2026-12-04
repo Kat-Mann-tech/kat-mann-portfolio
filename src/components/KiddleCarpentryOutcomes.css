@@ -1,0 +1,247 @@
+/* OUTCOMES & FUTURE DEVELOPMENT */
+
+.kc-outcomes {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+}
+
+.kc-outcomes-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.kc-outcomes h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.kc-outcomes h2 span {
+  color: var(--fuchsia);
+}
+
+.kc-outcomes-intro {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 3rem;
+}
+
+/* DELIVERED OUTCOMES */
+
+.kc-delivered-card,
+.kc-reflection-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.kc-delivered-card h3,
+.kc-reflection-card h3,
+.kc-future > h3 {
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.kc-delivered-card ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.kc-delivered-card li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.kc-delivered-card li svg {
+  color: var(--blueberry);
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+/* FUTURE DEVELOPMENT */
+
+.kc-future {
+  margin-top: 3rem;
+}
+
+.kc-future-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.kc-future-card {
+  background-color: var(--white);
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+.kc-future-card:nth-child(2) {
+  background-color: var(--pastel-pink);
+}
+
+.kc-future-card svg {
+  color: var(--blueberry);
+  font-size: 2rem;
+  margin-bottom: 1.25rem;
+}
+
+.kc-future-card h4 {
+  color: var(--blueberry);
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.kc-future-card p {
+  line-height: 1.8;
+}
+
+/* REFLECTION */
+
+.kc-reflection-card {
+  margin-top: 2rem;
+}
+
+.kc-reflection-card p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin-bottom: 1rem;
+}
+
+.kc-reflection-card p:last-child {
+  margin-bottom: 0;
+}
+
+/* NEXT PROJECT */
+
+.kc-next-project {
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 4rem 0;
+}
+
+.kc-next-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.kc-next-project .kc-section-label {
+  color: var(--highlight-pink);
+}
+
+.kc-next-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.kc-next-link h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 0.75rem;
+}
+
+.kc-next-link h2 span {
+  color: var(--highlight-pink);
+}
+
+.kc-next-link p {
+  font-size: 1.1rem;
+  color: var(--lavender);
+}
+
+.kc-next-arrow {
+  width: 65px;
+  height: 65px;
+  border: 1px solid var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1.8rem;
+  transition: all 0.3s ease;
+}
+
+.kc-next-link:hover .kc-next-arrow {
+  background-color: var(--fuchsia);
+  border-color: var(--fuchsia);
+  transform: translateX(5px);
+}
+
+.kc-next-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+}
+
+.kc-next-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.kc-next-footer a:hover {
+  color: var(--highlight-pink);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .kc-future-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .kc-outcomes,
+  .kc-next-project {
+    padding: 3rem 0;
+  }
+
+  .kc-outcomes-inner,
+  .kc-next-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .kc-delivered-card,
+  .kc-reflection-card,
+  .kc-future-card {
+    padding: 1.5rem;
+  }
+
+  .kc-outcomes-intro,
+  .kc-reflection-card p,
+  .kc-delivered-card li {
+    font-size: 1rem;
+  }
+
+  .kc-next-arrow {
+    width: 48px;
+    height: 48px;
+    font-size: 1.4rem;
+  }
+
+  .kc-next-link {
+    gap: 1rem;
+  }
+
+  .kc-next-link p {
+    font-size: 1rem;
+  }
+}

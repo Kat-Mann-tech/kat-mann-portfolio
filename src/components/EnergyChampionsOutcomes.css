@@ -1,0 +1,249 @@
+/* OUTCOMES & REFLECTIONS */
+
+.ec-outcomes {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+}
+
+.ec-outcomes-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-outcomes-header {
+  margin-bottom: 3rem;
+}
+
+.ec-outcomes-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-outcomes-header h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-outcomes-header h2 span {
+  color: var(--fuchsia);
+}
+
+.ec-outcomes-header > p:not(.ec-outcomes-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 850px;
+}
+
+/* OUTCOMES CARDS */
+
+.ec-outcomes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-outcomes-card {
+  padding: 2.5rem;
+  border-radius: 16px;
+}
+
+.ec-delivered {
+  background-color: var(--white);
+}
+
+.ec-learnt {
+  background-color: var(--pastel-pink);
+}
+
+.ec-outcomes-icon {
+  color: var(--blueberry);
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.ec-outcomes-card h3,
+.ec-looking-ahead h3 {
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.ec-delivered ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ec-delivered li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.ec-delivered li svg {
+  color: var(--blueberry);
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.ec-learnt p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.ec-learnt p:last-child {
+  margin-bottom: 0;
+}
+
+/* LOOKING AHEAD */
+
+.ec-looking-ahead {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.ec-looking-ahead p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 950px;
+}
+
+/* NEXT PROJECT */
+
+.ec-next-project {
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 4rem 0;
+}
+
+.ec-next-project-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.ec-next-project-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+}
+
+.ec-next-project-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.ec-next-project-link h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 0.75rem;
+}
+
+.ec-next-project-link p {
+  font-size: 1.15rem;
+  color: var(--lavender);
+}
+
+.ec-next-project-arrow {
+  width: 64px;
+  height: 64px;
+  border: 1.5px solid var(--white);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  flex-shrink: 0;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.ec-next-project-link:hover .ec-next-project-arrow {
+  background-color: var(--white);
+  color: var(--blueberry);
+  transform: translateX(5px);
+}
+
+.ec-next-project-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 1.5rem;
+  margin-top: 2rem;
+}
+
+.ec-next-project-footer a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.ec-next-project-footer a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .ec-outcomes,
+  .ec-next-project {
+    padding: 3rem 0;
+  }
+
+  .ec-outcomes-inner,
+  .ec-next-project-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .ec-outcomes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ec-outcomes-card,
+  .ec-looking-ahead {
+    padding: 1.5rem;
+  }
+
+  .ec-outcomes-card h3,
+  .ec-looking-ahead h3 {
+    font-size: 1.5rem;
+  }
+
+  .ec-next-project-link {
+    gap: 1rem;
+  }
+
+  .ec-next-project-link h2 {
+    font-size: 2rem;
+  }
+
+  .ec-next-project-link p {
+    font-size: 1rem;
+  }
+
+  .ec-next-project-arrow {
+    width: 48px;
+    height: 48px;
+    font-size: 1.25rem;
+  }
+}

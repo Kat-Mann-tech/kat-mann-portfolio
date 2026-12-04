@@ -1,0 +1,169 @@
+/* SHARED SCREENSHOT LIGHTBOX */
+
+.screenshot-dialog {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 3rem 1.5rem;
+  border: none;
+  background-color: transparent;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.screenshot-dialog[open] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.screenshot-dialog::backdrop {
+  background-color: rgba(20, 16, 45, 0.94);
+}
+
+/* IMAGE AND CAPTION */
+
+.screenshot-dialog-content {
+  max-width: calc(100vw - 12rem);
+  text-align: center;
+  margin: 0;
+}
+
+.screenshot-dialog-content img {
+  display: block;
+  max-width: 100%;
+  max-height: 78dvh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  margin: 0 auto;
+}
+
+.screenshot-dialog-content img[src*="logo-refined"] {
+  border: 3px solid rgba(255, 255, 255, 0.7);
+}
+
+.screenshot-dialog-content figcaption {
+  font-family: var(--font-main);
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-top: 1rem;
+  line-height: 1.5;
+}
+
+/* CLOSE BUTTON */
+
+.screenshot-dialog-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  font-size: 1.5rem;
+  z-index: 3;
+  transition: background-color 0.2s ease;
+}
+
+/* GALLERY NAVIGATION */
+
+.screenshot-gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  cursor: pointer;
+  z-index: 2;
+  transition: background-color 0.2s ease;
+}
+
+.screenshot-gallery-prev {
+  left: 2rem;
+}
+
+.screenshot-gallery-next {
+  right: 2rem;
+}
+
+.screenshot-gallery-arrow:hover,
+.screenshot-dialog-close:hover {
+  background-color: var(--pastel-pink);
+}
+
+/* KIDDLE CARPENTRY EXPAND ICON */
+
+.kc-expand-icon {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--white);
+  color: var(--blueberry);
+  transition: transform 0.2s ease;
+}
+
+.kc-logo-button:hover .kc-expand-icon,
+.kc-screenshot-button:hover .kc-expand-icon {
+  transform: scale(1.1);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .screenshot-dialog-content {
+    max-width: calc(100vw - 7rem);
+  }
+
+  .screenshot-dialog-content img {
+    max-height: 70dvh;
+  }
+
+  .screenshot-dialog-content figcaption {
+    font-size: 0.95rem;
+  }
+
+  .screenshot-gallery-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 1.4rem;
+  }
+
+  .screenshot-gallery-prev {
+    left: 0.75rem;
+  }
+
+  .screenshot-gallery-next {
+    right: 0.75rem;
+  }
+
+  .screenshot-dialog-close {
+    top: 12px;
+    right: 12px;
+  }
+}

@@ -1,0 +1,363 @@
+/* JOURNEY SECTION */
+
+.about-journey {
+  background-color: var(--soft-pink);
+  padding: 5rem 0;
+  scroll-margin-top: 90px;
+}
+
+.about-journey-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.journey-heading {
+  margin-bottom: 4rem;
+}
+
+.journey-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.journey-heading h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1rem;
+}
+
+.journey-heading h2 span {
+  color: var(--fuchsia);
+}
+
+.journey-intro {
+  font-size: 1.15rem;
+  max-width: 650px;
+  line-height: 1.8;
+}
+
+/* TIMELINE */
+
+.journey-timeline {
+  position: relative;
+  padding-left: 70px;
+}
+
+.journey-timeline::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  bottom: 0;
+  left: 22px;
+  width: 3px;
+  background-color: var(--lavender);
+}
+
+.journey-chapter {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 5rem;
+}
+
+.journey-marker {
+  position: absolute;
+  top: 0;
+  left: -70px;
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blueberry);
+  color: var(--white);
+  border: 4px solid var(--lavender);
+  border-radius: 50%;
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+  font-weight: 600;
+  z-index: 1;
+}
+
+/* CHAPTER TEXT */
+
+.chapter-label {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--fuchsia);
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.journey-text h3,
+.journey-next-chapter h3 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: var(--blueberry);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  margin-bottom: 1.25rem;
+}
+
+.journey-text p:not(.chapter-label),
+.journey-next-chapter p:not(.chapter-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+/* SCRAPBOOK PHOTOGRAPHS */
+
+.journey-photos {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--lavender);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  margin: 1rem 0;
+}
+
+.journey-polaroid {
+  position: relative;
+  background-color: var(--white);
+  padding: 12px 12px 6px;
+  box-shadow: 0 8px 20px rgba(33, 29, 53, 0.15);
+}
+
+.journey-polaroid img {
+  width: 100%;
+  height: auto;
+}
+
+.journey-polaroid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.8rem;
+  color: var(--blueberry);
+  text-align: center;
+  padding: 0.5rem 0;
+}
+
+.family-photo {
+  width: 85%;
+  max-width: 340px;
+  transform: rotate(-5deg);
+  z-index: 1;
+}
+
+.family-photo::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 100px;
+  height: 28px;
+  background-color: var(--pastel-pink);
+  opacity: 0.85;
+  transform: translateX(-50%) rotate(6deg);
+}
+
+.journey-photo-sparkle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: var(--fuchsia);
+  font-size: 3rem;
+}
+
+/* EARLY CAREER CARD */
+
+.journey-career-card {
+  background-color: var(--blueberry);
+  color: var(--white);
+  border-radius: var(--border-radius);
+  padding: 2.5rem;
+  position: relative;
+}
+
+.career-heart {
+  color: var(--highlight-pink);
+  font-size: 3rem;
+  margin-bottom: 1.25rem;
+}
+
+.journey-career-card h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 1.5rem;
+}
+
+.career-card-items {
+  display: flex;
+  flex-direction: column;
+}
+
+.career-card-items > div {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.career-card-items svg {
+  color: var(--highlight-pink);
+  font-size: 1.3rem;
+  flex-shrink: 0;
+}
+
+.career-card-caption {
+  font-family: var(--font-handwritten);
+  color: var(--highlight-pink);
+  font-size: 1.6rem;
+  margin-top: 1.5rem;
+}
+
+/* NEXT CHAPTER */
+
+.journey-final-chapter {
+  grid-template-columns: 1fr;
+  margin-bottom: 0;
+}
+
+.journey-next-chapter {
+  background-color: var(--lavender);
+  border-radius: var(--border-radius);
+  padding: 2.5rem;
+}
+
+.journey-next-chapter p {
+  max-width: 850px;
+}
+
+.journey-next-chapter a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--blueberry);
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+
+.journey-next-chapter a:hover {
+  color: var(--fuchsia);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .journey-chapter {
+    gap: 2rem;
+  }
+
+  .journey-photos {
+    min-height: 360px;
+  }
+
+  .journey-career-card {
+    padding: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-journey {
+    padding: 3rem 0;
+  }
+
+  .about-journey-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .journey-heading {
+    margin-bottom: 2.5rem;
+  }
+
+  .journey-intro {
+    font-size: 1rem;
+  }
+
+  .journey-timeline {
+    padding-left: 38px;
+  }
+
+  .journey-timeline::before {
+    left: 13px;
+  }
+
+  .journey-marker {
+    left: -38px;
+    width: 30px;
+    height: 30px;
+    font-size: 0.7rem;
+    border-width: 2px;
+  }
+
+  .journey-chapter {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .journey-text {
+    order: 1;
+  }
+
+  .journey-photos,
+  .journey-career-card {
+    order: 2;
+  }
+
+  .journey-photos {
+    min-height: 340px;
+  }
+
+  .journey-polaroid figcaption {
+    font-size: 1.3rem;
+  }
+
+  .journey-career-card h3 {
+    font-size: 1.6rem;
+  }
+
+  .journey-next-chapter {
+    padding: 1.5rem;
+  }
+
+  .journey-final-chapter {
+    margin-bottom: 0;
+  }
+
+  .journey-text p:not(.chapter-label),
+  .journey-next-chapter p:not(.chapter-label) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .journey-photos {
+    padding: 1.5rem;
+    min-height: 0;
+  }
+
+  .family-photo {
+    width: 95%;
+  }
+
+  .journey-photo-sparkle {
+    font-size: 2rem;
+    top: 8px;
+    right: 8px;
+  }
+}

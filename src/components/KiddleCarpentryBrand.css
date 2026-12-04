@@ -1,0 +1,260 @@
+/* VISUAL IDENTITY */
+
+.kc-brand {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+}
+
+.kc-brand-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+.kc-brand h2 {
+  color: var(--blueberry);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin-bottom: 1.5rem;
+}
+
+.kc-brand h2 span {
+  color: var(--fuchsia);
+}
+
+.kc-brand-intro {
+  max-width: 850px;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+/* LOGO COMPARISON */
+
+.kc-logo-comparison {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 50px minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+}
+
+.kc-logo-item {
+  min-width: 0;
+}
+
+.kc-brand-label {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: var(--blueberry);
+  margin-bottom: 1rem;
+}
+
+.kc-logo-display {
+  height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 1rem;
+}
+
+.kc-logo-original {
+  background-color: #f0f0f0;
+}
+
+.kc-logo-original img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.kc-logo-refined {
+  background-color: #172a22;
+  padding: 1.5rem;
+}
+
+.kc-logo-refined img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.kc-logo-item > p:last-child {
+  line-height: 1.7;
+}
+
+.kc-brand-arrow {
+  display: flex;
+  justify-content: center;
+  color: var(--blueberry);
+  font-size: 2rem;
+}
+
+/* EXPANDABLE LOGOS */
+
+.kc-logo-button {
+  position: relative;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+}
+
+.kc-logo-original.kc-logo-button {
+  padding: 0;
+}
+
+/* COLOUR PALETTE */
+
+.kc-palette-card {
+  background-color: var(--white);
+  border-radius: 16px;
+  padding: 2.5rem;
+  margin-top: 2rem;
+}
+
+.kc-palette-card h3 {
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.kc-palette-card > p {
+  max-width: 850px;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.kc-palette-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.kc-colour-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.kc-colour-swatch {
+  height: 100px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  margin-bottom: 0.5rem;
+}
+
+.kc-colour-item strong {
+  font-size: 0.95rem;
+}
+
+.kc-colour-item span {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+}
+
+/* TYPOGRAPHY */
+
+.kc-typography-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.kc-type-card {
+  padding: 2.5rem;
+  border-radius: 16px;
+}
+
+.kc-type-serif {
+  background-color: #172a22;
+  color: #f2ebdd;
+  font-family: Georgia, serif;
+}
+
+.kc-type-sans {
+  background-color: #f2ebdd;
+  color: #343536;
+  font-family: Arial, sans-serif;
+}
+
+.kc-type-label {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+.kc-type-serif .kc-type-label {
+  color: #c8b99b;
+}
+
+.kc-type-sample {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.3;
+  margin-bottom: 1rem;
+}
+
+.kc-type-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.kc-type-card > p:last-child {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .kc-palette-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .kc-brand {
+    padding: 3rem 0;
+  }
+
+  .kc-brand-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .kc-logo-comparison,
+  .kc-typography-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kc-brand-arrow {
+    transform: rotate(90deg);
+  }
+
+  .kc-logo-comparison,
+  .kc-palette-card,
+  .kc-type-card {
+    padding: 1.5rem;
+  }
+
+  .kc-logo-display {
+    height: 220px;
+  }
+
+  .kc-brand-intro {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .kc-palette-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

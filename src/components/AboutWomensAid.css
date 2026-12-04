@@ -1,0 +1,415 @@
+/* WOMEN'S AID SECTION */
+
+.womens-aid-section {
+  background-color: var(--lavender);
+  padding: 5rem 0;
+  scroll-margin-top: 90px;
+}
+
+.womens-aid-inner {
+  max-width: 1160px;
+  width: calc(100% - 4rem);
+  margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.womens-aid-label {
+  font-family: var(--font-code);
+  color: var(--blueberry);
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.womens-aid-heading {
+  margin-bottom: 3rem;
+}
+
+.womens-aid-heading h2 {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--blueberry);
+  max-width: 850px;
+}
+
+.womens-aid-heading h2 span,
+.wa-resources h3 span {
+  color: var(--fuchsia);
+}
+
+/* INTRODUCTION */
+
+.womens-aid-intro {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  margin-bottom: 3rem;
+}
+
+.womens-aid-story p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+
+.womens-aid-story p:last-child {
+  margin-bottom: 0;
+}
+
+/* FRONTLINE POLAROID */
+
+.womens-aid-frontline {
+  position: relative;
+  max-width: 300px;
+  width: 100%;
+  margin: 1rem auto;
+}
+
+.womens-aid-frontline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--pastel-pink);
+  transform: rotate(-6deg);
+}
+
+.wa-polaroid {
+  position: relative;
+  background-color: var(--white);
+  padding: 12px 12px 6px;
+  transform: rotate(3deg);
+  box-shadow: 0 8px 25px rgba(33, 29, 53, 0.12);
+}
+
+.wa-polaroid::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 100px;
+  height: 28px;
+  background-color: var(--pastel-pink);
+  opacity: 0.85;
+  transform: translateX(-50%) rotate(-6deg);
+  z-index: 2;
+}
+
+.wa-polaroid img {
+  width: 100%;
+  height: auto;
+}
+
+.wa-polaroid figcaption {
+  font-family: var(--font-handwritten);
+  font-size: 1.9rem;
+  color: var(--blueberry);
+  text-align: center;
+  padding: 0.6rem 0;
+}
+
+.wa-sparkle {
+  position: absolute;
+  top: -25px;
+  right: -25px;
+  color: var(--fuchsia);
+  font-size: 3rem;
+}
+
+/* IMPACT CARDS */
+
+.wa-impact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.wa-impact-card {
+  border-radius: var(--border-radius);
+  padding: 1.5rem 2rem;
+}
+
+.wa-national {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+.wa-demand {
+  background-color: var(--pastel-pink);
+  color: var(--blueberry);
+}
+
+.wa-impact-title {
+  display: block;
+  font-size: clamp(2rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.wa-impact-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 460px;
+}
+
+/* DIGITAL RESOURCES */
+
+.wa-resources {
+  margin-bottom: 4rem;
+}
+
+.wa-resources h3 {
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  font-weight: 800;
+  color: var(--blueberry);
+  letter-spacing: -1px;
+  margin-bottom: 1rem;
+}
+
+.wa-resources-intro {
+  max-width: 780px;
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.wa-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.wa-resource-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: var(--white);
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.wa-resource-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(33, 29, 53, 0.08);
+}
+
+.wa-resource-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  background-color: var(--soft-pink);
+  color: var(--fuchsia);
+  font-size: 1.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.wa-resource-card h4 {
+  color: var(--blueberry);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.wa-resource-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.wa-resource-card a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blueberry);
+  font-weight: 600;
+  margin-top: auto;
+}
+
+.wa-resource-card a:hover {
+  text-decoration: underline;
+}
+
+/* ADVOCACY PHOTOGRAPHS */
+
+.wa-photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  padding: 1rem 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.wa-event-photo {
+  background-color: var(--white);
+  padding: 12px 12px 6px;
+  box-shadow: 0 8px 25px rgba(33, 29, 53, 0.12);
+}
+
+.wa-march {
+  transform: rotate(-3deg);
+}
+
+.wa-sign {
+  transform: rotate(3deg);
+}
+
+.wa-event-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: var(--white);
+}
+
+.wa-event-photo figcaption {
+  font-family: var(--font-handwritten);
+  color: var(--blueberry);
+  font-size: 1.8rem;
+  text-align: center;
+  padding: 0.6rem 0;
+}
+
+/* REFLECTION CARD */
+
+.wa-reflection {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: 2rem;
+  background-color: var(--blueberry);
+  color: var(--white);
+  padding: 3rem;
+  border-radius: var(--border-radius);
+}
+
+.wa-reflection-icon {
+  color: var(--highlight-pink);
+  font-size: 3.5rem;
+}
+
+.wa-reflection-label {
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  color: var(--highlight-pink);
+  margin-bottom: 1rem;
+}
+
+.wa-reflection h3 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+}
+
+.wa-reflection p:not(.wa-reflection-label) {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  max-width: 850px;
+  margin-bottom: 1rem;
+}
+
+.wa-reflection p:last-child {
+  margin-bottom: 0;
+}
+
+/* RESPONSIVE - TABLET */
+
+@media (max-width: 1000px) {
+  .womens-aid-intro {
+    gap: 1.5rem;
+  }
+
+  .wa-resource-card {
+    padding: 1.5rem;
+  }
+
+  .wa-impact-card {
+    padding: 1.5rem;
+  }
+}
+
+/* RESPONSIVE - MOBILE */
+
+@media (max-width: 768px) {
+  .womens-aid-section {
+    padding: 3rem 0;
+  }
+
+  .womens-aid-inner {
+    width: calc(100% - 2.5rem);
+  }
+
+  .womens-aid-heading {
+    margin-bottom: 2rem;
+  }
+
+  .womens-aid-intro {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .womens-aid-story p {
+    font-size: 1rem;
+  }
+
+  .womens-aid-frontline {
+    max-width: 280px;
+    width: 85%;
+  }
+
+  .wa-impact-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .wa-resource-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .wa-resources {
+    margin-bottom: 3rem;
+  }
+
+  .wa-photo-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 0.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .wa-event-photo {
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .wa-event-photo figcaption {
+    font-size: 1.5rem;
+  }
+
+  .wa-reflection {
+    grid-template-columns: 1fr;
+    padding: 2rem;
+    gap: 1rem;
+  }
+
+  .wa-reflection-icon {
+    font-size: 2.5rem;
+  }
+
+  .wa-reflection p:not(.wa-reflection-label) {
+    font-size: 1rem;
+  }
+}

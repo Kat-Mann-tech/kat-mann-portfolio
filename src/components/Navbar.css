@@ -1,0 +1,262 @@
+/* NAVBAR */
+
+.navbar {
+  background-color: var(--code-background);
+  color: var(--white);
+}
+
+.navbar .navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 1rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--highlight-pink);
+}
+
+.nav-links a.active:not(.nav-contact) {
+  border-bottom: 2px solid var(--highlight-pink);
+}
+
+/* CONTACT BUTTON */
+
+.nav-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--fuchsia);
+  color: var(--white);
+  padding: 0.6rem 1.3rem;
+  border-radius: 50px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-links .nav-contact:hover {
+  background-color: var(--white);
+  color: var(--blueberry);
+}
+
+.nav-contact.active {
+  outline: 2px solid var(--white);
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.8rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 768px) {
+  .navbar-inner {
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    padding: 1.5rem 0 0.5rem;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+}
+
+/* PROJECTS DROPDOWN */
+
+.navbar {
+  position: relative;
+  z-index: 100;
+}
+
+.nav-projects {
+  position: relative;
+}
+
+.nav-projects-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* DROPDOWN CHEVRON */
+
+.projects-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--white);
+  font-size: 1.1rem;
+  padding: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.projects-toggle:hover,
+.nav-projects:hover .projects-toggle,
+.nav-projects-trigger:has(a.active) .projects-toggle {
+  color: var(--highlight-pink);
+}
+
+.projects-toggle svg {
+  transition: transform 0.2s ease;
+}
+
+.projects-toggle.expanded svg {
+  transform: rotate(180deg);
+}
+
+/* DROPDOWN CONTAINER */
+
+.projects-dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  padding-top: 1rem;
+}
+
+.projects-dropdown.dropdown-open {
+  display: block;
+}
+
+.projects-dropdown-inner {
+  background-color: var(--code-background);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 0.75rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ALL PROJECTS LINK */
+
+.dropdown-all-projects {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.dropdown-all-projects svg {
+  color: var(--highlight-pink);
+  font-size: 1.1rem;
+}
+
+.dropdown-divider {
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin: 0.5rem 0;
+}
+
+/* INDIVIDUAL PROJECT LINKS */
+
+.dropdown-project {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.85rem 0.75rem;
+  border-radius: 8px;
+}
+
+.dropdown-project-label {
+  font-family: var(--font-code);
+  color: var(--highlight-pink);
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.projects-dropdown a {
+  color: var(--white);
+  transition: background-color 0.2s ease;
+}
+
+.projects-dropdown a:hover,
+.projects-dropdown a.active {
+  background-color: var(--blueberry);
+  color: var(--white);
+}
+
+/* REMOVE UNDERLINE FROM DROPDOWN LINKS */
+
+.nav-links .projects-dropdown a.active {
+  border-bottom: none;
+}
+
+/* KEEP PROJECTS HIGHLIGHTED */
+
+.nav-projects-trigger a.active {
+  color: var(--highlight-pink);
+}
+
+/* MOBILE PROJECTS SUBMENU */
+
+@media (max-width: 768px) {
+  .nav-projects {
+    width: 100%;
+  }
+
+  .nav-projects-trigger {
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .projects-toggle {
+    font-size: 1.3rem;
+    padding: 0.5rem;
+  }
+
+  .projects-dropdown {
+    position: static;
+    transform: none;
+    width: 100%;
+    padding-top: 0.75rem;
+  }
+
+  .projects-dropdown-inner {
+    background-color: var(--blueberry);
+    box-shadow: none;
+    border: none;
+  }
+
+  .projects-dropdown a:hover,
+  .projects-dropdown a.active {
+    background-color: var(--code-background);
+  }
+}
