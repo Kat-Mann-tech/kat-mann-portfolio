@@ -1,16 +1,149 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Kat Mann - Frontend Developer and UI/UX Design](./docs/kat-mann-banner.png)
 
-Currently, two official plugins are available:
+# Personal Developer Portfolio
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A responsive personal portfolio designed and developed to showcase my frontend development skills, UI/UX design capabilities and human-centred approach to digital projects.
 
-## React Compiler
+**Live website:** [katmann.co.uk](https://katmann.co.uk)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies used
 
-## Expanding the ESLint configuration
+![React](https://img.shields.io/badge/React-3025BC?style=for-the-badge&logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-3025BC?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-3025BC?style=for-the-badge&logo=html&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-3025BC?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-3025BC?style=for-the-badge&logo=vite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-3025BC?style=for-the-badge&logo=cloudflare&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-3025BC?style=for-the-badge&logo=github&logoColor=white)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project overview
+
+This portfolio was designed and developed from scratch to establish a cohesive personal brand and showcase my transition into frontend development and UI/UX design.
+
+The project brings together responsive development, visual design, accessibility, performance optimisation and real-world project case studies.
+
+## Key features
+
+- Responsive layouts across desktop, tablet and mobile
+- Reusable React components
+- Client-side navigation using React Router
+- Detailed project case studies
+- Interactive project carousel and image galleries
+- Downloadable CV in PDF and Word formats
+- Contact form integration using Web3Forms
+- Page-specific SEO metadata
+- Custom favicon and visual branding
+- Locally hosted fonts and optimised images
+- Privacy notice and contact form privacy information
+
+## Design and branding
+
+The visual identity was developed to reflect my personality and approach to digital design: creative, approachable, professional and people-focused.
+
+### Colour palette
+
+| Colour | Hex |
+| --- | --- |
+| Classic Blueberry | `#3025BC` |
+| Electric Fuchsia | `#E7086E` |
+| Soft Pink | `#FFF8FC` |
+| Lavender | `#E8E2FF` |
+| Highlight Pink | `#FF90C8` |
+| Dark Blueberry | `#211878` |
+
+### Typography
+
+- **Outfit** - primary website typography
+- **JetBrains Mono** - branding and code-inspired elements
+- **Caveat** - handwritten decorative elements
+
+## Featured projects
+
+### Energy Champions App
+
+A mobile-first web application developed for Bath & West Community Energy to support community energy volunteers and simplify data collection.
+
+### Kiddle Carpentry & Roofing
+
+A responsive business website designed to showcase craftsmanship, establish a cohesive digital brand and simplify customer enquiries.
+
+### MYS Beauty
+
+An ongoing UI/UX design and development project for an independent beauty and training business, following a human-centred design process.
+
+## Accessibility and performance
+
+Accessibility, usability and performance were considered throughout the development process.
+
+Testing included:
+
+- Google Lighthouse audits
+- Responsive layout testing
+- Navigation and interaction testing
+- Contact form validation
+- Image and font optimisation
+- Colour contrast review
+
+Pre-launch mobile Lighthouse testing across all nine pages achieved:
+
+| Category | Score range |
+| --- | --- |
+| Performance | 95–100 |
+| Accessibility | 93–100 |
+| Best practices | 100 |
+| SEO | 100 |
+
+## Running the project locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Kat-Mann-tech/kat-mann-portfolio.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd kat-mann-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+To enable contact form submissions, create a `.env.local` file in the project root and provide your own Web3Forms access key:
+
+```env
+VITE_WEB3FORMS_ACCESS_KEY=your_access_key
+```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+## Deployment
+
+The website is hosted on Cloudflare Pages and connected to GitHub for automated deployments.
+
+## Connect with me
+
+- **Website:** [katmann.co.uk](https://katmann.co.uk)
+- **LinkedIn:** [Kat Mann](https://linkedin.com/in/kat-mann-677920294)
+- **Email:** hello@katmann.co.uk
+
+---
+
+Designed and developed by Kat Mann.
+
+*Designs for people. Driven by purpose.*
