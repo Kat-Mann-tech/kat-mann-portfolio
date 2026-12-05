@@ -29,7 +29,7 @@ function ContactCTA() {
           </Link>
 
           <a
-            href="https://www.linkedin.com/in/kat-mann/"
+            href="https://linkedin.com/in/kat-mann-677920294"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-cta-secondary"
