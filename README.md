@@ -87,12 +87,13 @@ Testing included:
 
 Pre-launch mobile Lighthouse testing across all nine pages achieved:
 
-| Category | Score range |
+| Category | Average score |
 | --- | --- |
-| Performance | 95–100 |
-| Accessibility | 93–100 |
-| Best practices | 100 |
-| SEO | 100 |
+| Performance | 99.8/100 |
+| Accessibility | 96.9/100 |
+| Best practices | 100/100 |
+| SEO | 100/100 |
+
 
 ## Running the project locally
 
